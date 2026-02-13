@@ -1,4 +1,8 @@
 .vercel
+
+# .NET
+**/bin/
+**/obj/
 .env
 node_modules
 *.lock
