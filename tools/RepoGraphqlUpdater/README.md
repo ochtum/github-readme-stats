@@ -33,6 +33,6 @@ dotnet run --project tools/RepoGraphqlUpdater -- \
   run: |
     dotnet run --project tools/RepoGraphqlUpdater -- \
       --owner ${{ github.repository_owner }} \
-      --repo github.event.repository.name \
+      --repo ${{ github.event.repository.name }} \
       --file README.md
 ```
